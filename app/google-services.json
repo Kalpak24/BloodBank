@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "94905307308",
+    "firebase_url": "https://bloodbank-702c3-default-rtdb.firebaseio.com",
+    "project_id": "bloodbank-702c3",
+    "storage_bucket": "bloodbank-702c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94905307308:android:6fedc899fd3001a2594f09",
+        "android_client_info": {
+          "package_name": "com.namah.bloodbank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA07v6PRw2p9A1SmvW38P5gljxyQZU-jI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

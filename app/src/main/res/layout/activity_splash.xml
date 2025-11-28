@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    tools:context=".SplashActivity"
+    android:gravity="center"
+    android:background="@color/background_prime">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+    <ImageView
+        android:layout_width="@dimen/_180sdp"
+        android:layout_height="@dimen/_170sdp"
+        android:src="@drawable/logo"
+        android:id="@+id/load_image"
+        android:layout_centerHorizontal="true"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blood"
+        android:id="@+id/text_blood"
+        android:fontFamily="@font/josefinsanssemibold"
+        android:textSize="@dimen/_34sdp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/_150sdp"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Point"
+        android:layout_below="@id/text_blood"
+        android:id="@+id/text_point"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/josefinsanssemibold"
+        android:textSize="@dimen/_30sdp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="@dimen/_12sdp"
+        />
+    </RelativeLayout>
+
+
+
+
+
+
+</RelativeLayout>

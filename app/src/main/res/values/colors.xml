@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#992222</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#673AB7</color>
+<!--    <color name="primary">#D80032</color>-->
+<!--    <color name="secondary">#490008</color>-->
+    <color name="primary_dark">#c13f31</color>
+<!--    <color name="white">#FFFFFF</color>-->
+    <color name="white1">#E6CBC9C9</color>
+<!--    <color name="black">#000000</color>-->
+    <color name="black1">#AE000000</color>
+    <color name="background_prime">#D9D9D9</color>
+    <color name="gray">#979797</color>
+
+    <color name="transparent_black_ten_percent">#1A000000</color>
+
+
+
+
+    <color name="primary">#D32F2F</color>
+    <color name="secondary">#303F9F</color>
+    <color name="green">#4CAF50</color>
+    <color name="green_light">#81C784</color>
+    <color name="red">#F44336</color>
+    <color name="red_light">#E57373</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
